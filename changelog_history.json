@@ -1,5 +1,15 @@
 [
     {
+        "version": "F1.1.25",
+        "release_date": "2026-12-02",
+        "changelog": [
+            "Báo cáo sử dụng kinh phí Thành phố: cột Số lượng lấy từ phiếu chi/báo nợ, thêm cột Mức chi (Số lượng × Mức chi = Số tiền); dòng chưa có số lượng/mức chi được tô vàng và nhắc trước khi in/xuất Word, nhập thẳng trên báo cáo và lưu kèm báo cáo",
+            "Báo cáo tháng mẫu CV 2837: thêm mục thuyết minh liệt kê toàn bộ khoản chi từ nguồn Thành phố (TK 337) theo từng mục, kèm chứng từ",
+            "Báo cáo tháng mẫu CV 2837 (bản in và Excel): phần thuyết minh bên trái chữ nhỏ, khối ký bên phải; Excel in vừa 1 trang ngang, không còn ô hiện \"####\"",
+            "Công khai nguồn quỹ (Quỹ Vì người nghèo, Quỹ Biển Đảo): thêm \"Nguồn thu Thành phố\" / \"Nguồn chi Thành phố\" và khối tóm tắt nguồn quỹ + nguồn Thành phố; phiếu nhiều dòng tính đúng theo từng dòng nội dung"
+        ]
+    },
+    {
         "version": "F1.1.24",
         "release_date": "2026-11-26",
         "changelog": [
