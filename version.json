@@ -1,13 +1,14 @@
 {
-  "version": "F1.1.25",
-  "release_date": "2026-12-02",
-  "download_url": "https://github.com/luandiepueh/QuanLyQuyXH/releases/download/F1.1.25/QuanLyQuyXH_F1.1.25.zip",
+  "version": "F1.1.26",
+  "release_date": "2026-12-03",
+  "download_url": "https://github.com/luandiepueh/QuanLyQuyXH/releases/download/F1.1.26/QuanLyQuyXH_F1.1.26.zip",
   "changelog": [
-    "Báo cáo sử dụng kinh phí Thành phố: cột Số lượng lấy từ phiếu chi/báo nợ, thêm cột Mức chi (Số lượng × Mức chi = Số tiền); dòng chưa có số lượng/mức chi được tô vàng và nhắc trước khi in/xuất Word, nhập thẳng trên báo cáo và lưu kèm báo cáo",
-    "Báo cáo tháng mẫu CV 2837: thêm mục thuyết minh liệt kê toàn bộ khoản chi từ nguồn Thành phố (TK 337) theo từng mục, kèm chứng từ",
-    "Báo cáo tháng mẫu CV 2837 (bản in và Excel): phần thuyết minh bên trái chữ nhỏ, khối ký bên phải; Excel in vừa 1 trang ngang, không còn ô hiện \"####\"",
-    "Công khai nguồn quỹ (Quỹ Vì người nghèo, Quỹ Biển Đảo): thêm \"Nguồn thu Thành phố\" / \"Nguồn chi Thành phố\" và khối tóm tắt nguồn quỹ + nguồn Thành phố; phiếu nhiều dòng tính đúng theo từng dòng nội dung"
+    "Công khai nguồn quỹ: sửa lỗi hiển thị",
+    "Báo cáo tháng (mọi mẫu) và Báo cáo tháng mẫu CV 2837: tồn đầu, thu, chi tính cùng công thức với Công khai nguồn quỹ; tự đối chiếu với sổ cái và hiện cảnh báo khi lệch; báo cáo đã lưu theo cách tính cũ có ghi chú",
+    "Chứng từ ghi thẳng vào tài khoản nguồn quỹ (411/412/414/421) ngoài kết chuyển được tách dòng riêng trên Công khai/Báo cáo tháng và có ô nhắc kiểm tra lại định khoản",
+    "Số dư các sổ, báo cáo đúng cả khi năm trước chưa chuyển niên độ; Báo cáo tháng không cho chọn khoảng ngày vắt qua 2 năm",
+    "Trang chủ: khung \"Thu hộ / Chi hộ\" chỉ hiện khi TK 138/338 còn số dư treo, đã tất toán thì tự ẩn"
   ],
-  "sha256": "37d02315ccdc201ad4da99465624203d88fbad3610624306459e467cdddfe127",
-  "size": 58985207
+  "sha256": "c6fdca5a769e405cc5ca7b6e5906deb76b6d363a73554ca579717c955adc643a",
+  "size": 59012447
 }

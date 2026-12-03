@@ -1,5 +1,16 @@
 [
     {
+        "version": "F1.1.26",
+        "release_date": "2026-12-03",
+        "changelog": [
+            "Công khai nguồn quỹ: sửa lỗi hiển thị",
+            "Báo cáo tháng (mọi mẫu) và Báo cáo tháng mẫu CV 2837: tồn đầu, thu, chi tính cùng công thức với Công khai nguồn quỹ; tự đối chiếu với sổ cái và hiện cảnh báo khi lệch; báo cáo đã lưu theo cách tính cũ có ghi chú",
+            "Chứng từ ghi thẳng vào tài khoản nguồn quỹ (411/412/414/421) ngoài kết chuyển được tách dòng riêng trên Công khai/Báo cáo tháng và có ô nhắc kiểm tra lại định khoản",
+            "Số dư các sổ, báo cáo đúng cả khi năm trước chưa chuyển niên độ; Báo cáo tháng không cho chọn khoảng ngày vắt qua 2 năm",
+            "Trang chủ: khung \"Thu hộ / Chi hộ\" chỉ hiện khi TK 138/338 còn số dư treo, đã tất toán thì tự ẩn"
+        ]
+    },
+    {
         "version": "F1.1.25",
         "release_date": "2026-12-02",
         "changelog": [
