@@ -1,14 +1,15 @@
 {
-  "version": "F1.1.26",
-  "release_date": "2026-12-03",
-  "download_url": "https://github.com/luandiepueh/QuanLyQuyXH/releases/download/F1.1.26/QuanLyQuyXH_F1.1.26.zip",
+  "version": "F1.1.27",
+  "release_date": "2026-12-14",
+  "download_url": "https://github.com/luandiepueh/QuanLyQuyXH/releases/download/F1.1.27/QuanLyQuyXH_F1.1.27.zip",
   "changelog": [
-    "Công khai nguồn quỹ: sửa lỗi hiển thị",
-    "Báo cáo tháng (mọi mẫu) và Báo cáo tháng mẫu CV 2837: tồn đầu, thu, chi tính cùng công thức với Công khai nguồn quỹ; tự đối chiếu với sổ cái và hiện cảnh báo khi lệch; báo cáo đã lưu theo cách tính cũ có ghi chú",
-    "Chứng từ ghi thẳng vào tài khoản nguồn quỹ (411/412/414/421) ngoài kết chuyển được tách dòng riêng trên Công khai/Báo cáo tháng và có ô nhắc kiểm tra lại định khoản",
-    "Số dư các sổ, báo cáo đúng cả khi năm trước chưa chuyển niên độ; Báo cáo tháng không cho chọn khoảng ngày vắt qua 2 năm",
-    "Trang chủ: khung \"Thu hộ / Chi hộ\" chỉ hiện khi TK 138/338 còn số dư treo, đã tất toán thì tự ẩn"
+    "Chứng từ ghi sổ: sửa lỗi bấm Xóa không xóa được chứng từ; khi chứng từ ghi sổ có tiền mặt/tiền gửi (TK 111/112) phần mềm nhắc dùng Phiếu thu, Phiếu chi, Báo Có, Báo Nợ",
+    "Kiểm tra dữ liệu: bỏ các cảnh báo thừa — mục \"Chi quản lý quỹ\" khi đơn vị đã tự thêm mục chi quản lý quỹ (TK 6422), và quan hệ tài khoản cha–con ở các quỹ chưa mở (phần mềm tự sửa, không đổi số liệu)",
+    "Báo cáo sử dụng kinh phí Thành phố: chỉ dùng cho quỹ Vì người nghèo và quỹ Biển Đảo, lịch sử lưu đúng theo từng quỹ; khoản hoàn trả (cả phiếu chi và báo nợ) không còn bị trừ 2 lần",
+    "Giấy xác nhận chuyển khoản theo mẫu mới: thêm tài khoản nhận tiền, kho bạc/ngân hàng tự theo tài khoản, khối ký \"TM. Ban vận động\"",
+    "Sửa lỗi không mở được màn Thêm/Sửa báo cáo tùy chỉnh và Excel báo cáo tháng Biển Đảo khi đang mở quỹ khác",
+    "Cải tiến nội bộ giúp phần mềm ổn định, dễ bảo trì"
   ],
-  "sha256": "c6fdca5a769e405cc5ca7b6e5906deb76b6d363a73554ca579717c955adc643a",
-  "size": 59012447
+  "sha256": "01d47057f65d8a475d7a2d1b31ed3c0674a74ee9592422e94f28e21d8edcc5c0",
+  "size": 58529364
 }

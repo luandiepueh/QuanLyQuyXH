@@ -1,5 +1,17 @@
 [
     {
+        "version": "F1.1.27",
+        "release_date": "2026-12-14",
+        "changelog": [
+            "Chứng từ ghi sổ: sửa lỗi bấm Xóa không xóa được chứng từ; khi chứng từ ghi sổ có tiền mặt/tiền gửi (TK 111/112) phần mềm nhắc dùng Phiếu thu, Phiếu chi, Báo Có, Báo Nợ",
+            "Kiểm tra dữ liệu: bỏ các cảnh báo thừa — mục \"Chi quản lý quỹ\" khi đơn vị đã tự thêm mục chi quản lý quỹ (TK 6422), và quan hệ tài khoản cha–con ở các quỹ chưa mở (phần mềm tự sửa, không đổi số liệu)",
+            "Báo cáo sử dụng kinh phí Thành phố: chỉ dùng cho quỹ Vì người nghèo và quỹ Biển Đảo, lịch sử lưu đúng theo từng quỹ; khoản hoàn trả (cả phiếu chi và báo nợ) không còn bị trừ 2 lần",
+            "Giấy xác nhận chuyển khoản theo mẫu mới: thêm tài khoản nhận tiền, kho bạc/ngân hàng tự theo tài khoản, khối ký \"TM. Ban vận động\"",
+            "Sửa lỗi không mở được màn Thêm/Sửa báo cáo tùy chỉnh và Excel báo cáo tháng Biển Đảo khi đang mở quỹ khác",
+            "Cải tiến nội bộ giúp phần mềm ổn định, dễ bảo trì"
+        ]
+    },
+    {
         "version": "F1.1.26",
         "release_date": "2026-12-03",
         "changelog": [
