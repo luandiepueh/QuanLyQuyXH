@@ -1,15 +1,18 @@
 {
-  "version": "F1.1.27",
-  "release_date": "2026-12-14",
-  "download_url": "https://github.com/luandiepueh/QuanLyQuyXH/releases/download/F1.1.27/QuanLyQuyXH_F1.1.27.zip",
+  "version": "F1.1.28",
+  "release_date": "2026-12-21",
+  "download_url": "https://github.com/luandiepueh/QuanLyQuyXH/releases/download/F1.1.28/QuanLyQuyXH_F1.1.28.zip",
   "changelog": [
-    "Chứng từ ghi sổ: sửa lỗi bấm Xóa không xóa được chứng từ; khi chứng từ ghi sổ có tiền mặt/tiền gửi (TK 111/112) phần mềm nhắc dùng Phiếu thu, Phiếu chi, Báo Có, Báo Nợ",
-    "Kiểm tra dữ liệu: bỏ các cảnh báo thừa — mục \"Chi quản lý quỹ\" khi đơn vị đã tự thêm mục chi quản lý quỹ (TK 6422), và quan hệ tài khoản cha–con ở các quỹ chưa mở (phần mềm tự sửa, không đổi số liệu)",
-    "Báo cáo sử dụng kinh phí Thành phố: chỉ dùng cho quỹ Vì người nghèo và quỹ Biển Đảo, lịch sử lưu đúng theo từng quỹ; khoản hoàn trả (cả phiếu chi và báo nợ) không còn bị trừ 2 lần",
-    "Giấy xác nhận chuyển khoản theo mẫu mới: thêm tài khoản nhận tiền, kho bạc/ngân hàng tự theo tài khoản, khối ký \"TM. Ban vận động\"",
-    "Sửa lỗi không mở được màn Thêm/Sửa báo cáo tùy chỉnh và Excel báo cáo tháng Biển Đảo khi đang mở quỹ khác",
-    "Cải tiến nội bộ giúp phần mềm ổn định, dễ bảo trì"
+    "Máy thủ quỹ riêng: thủ quỹ cài phần mềm trên máy của mình bằng key thủ quỹ, lập biên lai rồi phần mềm tự gửi sang máy kế toán qua mạng nội bộ (hoặc gửi bằng tệp). Khi thủ quỹ nghỉ, kế toán nhận quyển biên lai để lập thay; thủ quỹ đi làm lại bấm \"Nhận lại quyển\" để lập tiếp. Cách cũ (thủ quỹ dùng chung máy kế toán qua WiFi) vẫn dùng bình thường — cần key thủ quỹ xin liên hệ tác giả",
+    "Phiếu thu, phiếu chi, Báo Có, Báo Nợ: hiện số tiền bằng chữ ngay khi gõ, gõ tắt số tiền (k = nghìn, t = triệu), tự lưu bản nháp; lưu bị lỗi thì điền lại phần vừa nhập; hỏi lại trước khi rời trang hoặc đóng phần mềm khi phiếu chưa lưu",
+    "Biên lai: nút \"Lưu & tạo tiếp\", gợi ý tên người nộp, danh sách có cột Người lập; sửa hàng loạt qua Excel (ngày, người nộp, địa chỉ, điện thoại, nội dung, ghi chú), chọn nhiều biên lai để xóa hẳn; bảng kê nhiều mục lục và thiết lập ký hiệu, số biên lai",
+    "Giao diện mới: lịch chọn ngày, ô chọn có tìm nhanh, hộp xác nhận khi xóa; menu Sổ kế toán chia 4 nhóm; Tra cứu chứng từ bố cục mới; gõ vào ô \"Tìm chức năng\" trên cùng (hoặc bấm Ctrl+K) để tìm nhanh cả chứng từ theo số phiếu, tên người, nội dung, số tiền",
+    "Trang chủ: thẻ \"Việc cần làm\", \"Thiết lập ban đầu\" cho quỹ mới, ghim sổ/báo cáo hay dùng, nhắc sao lưu khi lâu chưa sao lưu; dải cảnh báo dữ liệu thu gọn một dòng, ẩn được trong phiên làm việc",
+    "Sổ kế toán và báo cáo (kể cả Báo cáo tháng, CV 2837, Công khai nguồn quỹ) nhớ kỳ đã chọn; sổ chưa có số liệu thì hướng dẫn bước tiếp theo",
+    "Sao lưu: các chức năng sao lưu, phục hồi gom vào menu Hệ thống › Sao lưu & Phục hồi; sao lưu khi đóng phần mềm bật sẵn (đơn vị đã tự tắt thì vẫn giữ tắt); bản sao lưu TỰ ĐỘNG trong máy cũ hơn 30 ngày được tự dọn (luôn giữ ít nhất 30 bản gần nhất) — bản sao lưu đơn vị tự lưu ra USB, ổ khác không bị đụng tới",
+    "Thông tin đơn vị đồng bộ sang các quỹ khác bằng một nút; Bảng thi đua chọn nhiều đối tượng cùng lúc, sắp theo tên; điều khoản sử dụng trình bày lại gọn, dễ đọc",
+    "Sửa lỗi gõ dấu phẩy trong ô chữ (địa chỉ, diễn giải…) bị đổi thành dấu chấm"
   ],
-  "sha256": "01d47057f65d8a475d7a2d1b31ed3c0674a74ee9592422e94f28e21d8edcc5c0",
-  "size": 58529364
+  "sha256": "c36ad16e9dd4c5a16b7ee8f87e9fdc2f11d82b053ae7a7025743e979aef4689f",
+  "size": 58893830
 }
