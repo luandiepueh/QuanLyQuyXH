@@ -1,16 +1,17 @@
 {
-  "version": "F1.1.29",
-  "release_date": "2026-12-27",
-  "download_url": "https://github.com/luandiepueh/QuanLyQuyXH/releases/download/F1.1.29/QuanLyQuyXH_F1.1.29.zip",
+  "version": "F1.1.30",
+  "release_date": "2027-01-01",
+  "download_url": "https://github.com/luandiepueh/QuanLyQuyXH/releases/download/F1.1.30/QuanLyQuyXH_F1.1.30.zip",
   "changelog": [
-    "Chạy nhanh hơn nhiều khi dữ liệu lớn (đã thử tới 1.000.000 chứng từ/năm): Trang chủ, Sổ thu/Sổ chi, Sổ chi tiết mục lục, Sổ cái, Sổ tiền gửi, Công khai nguồn quỹ, Báo cáo tháng. Đơn vị có rất nhiều chứng từ: lần mở đầu sau khi cập nhật có trang chờ \"đang chuẩn bị số liệu\", những lần sau mở nhanh",
-    "Sửa lỗi Sổ thu/Sổ chi và Sổ chi tiết mục lục không mở được khi kỳ xem có trên 30.000 phiếu",
-    "Mục Cập nhật chuyển vào menu Hệ thống; khi có bản mới, phần mềm báo ngay ở đầu Trang chủ",
-    "Kiểm kê quỹ điền sẵn số liệu, có ngoại tệ; nút \"+\" thêm nhanh đối tượng ngay trên phiếu; khối \"Tạm ứng chưa xong\" có nút quyết toán hoặc thu lại; tạo bảng kê và Phiếu Thu bằng một lần bấm; nút \"Lưu & mới\"",
-    "Danh sách biên lai và nhà tài trợ chia trang, có ô tìm; máy thủ quỹ riêng tự gửi nốt biên lai cuối cùng",
-    "Giao diện các trang thống nhất một khuôn, màu theo từng quỹ; Chia sẻ WiFi chuyển sang menu Biên lai; phần giải thích gom vào nút hỏi đáp",
-    "Biên bản kiểm kê quỹ (mẫu 08a-TT) ghi đúng căn cứ Thông tư 41/2022/TT-BTC"
+    "Sang năm mới khi năm cũ chưa khóa sổ: Trang chủ, phiếu thu/chi, sổ tạm ứng, sổ đầu tư và số dư theo nguồn ngân hàng vẫn hiện đúng số dư mang sang, không còn về 0. Có nút Mở niên độ năm mới ở Hệ thống → Chọn niên độ làm việc, không cần khóa sổ năm cũ trước. Khi khóa sổ, phần mềm báo trước nếu có phiếu của năm sau bị âm quỹ",
+    "Quỹ Vì người nghèo: chi quản lý quỹ theo dõi riêng qua TK 138 (ngân sách cấp bù), không tính vào tiền vận động; có sổ Chi quản lý quỹ (TK 138) và nút chuyển các khoản đã ghi TK 6422 sang TK 138. Các phiếu cũ giữ nguyên cho tới khi đơn vị bấm chuyển. Quỹ Biển Đảo không thay đổi",
+    "Báo cáo năm mới cho Quỹ Vì người nghèo và Quỹ Biển Đảo: tách nguồn địa phương và nguồn Thành phố, xuất Excel theo mẫu, lưu và cấp số hiệu",
+    "Chọn mục lục nhanh hơn: phiếu chi, Báo Nợ mở bảng mục chi chia nhóm trên một màn hình; phiếu thu, Báo Có chọn theo thẻ \"Tiền này từ đâu?\". Gõ nhanh được cả mục, số tiền và nguồn, ví dụ \"05 5tr tp\"",
+    "Thứ tự ô trên 4 loại phiếu: người nộp/nhận, diễn giải, rồi tới số tiền; chọn đối tượng thì có gợi ý theo phiếu lần trước",
+    "Thêm ô Số lượt, Số thẻ ở các mục chi cần khai. Báo cáo nhiều tháng lấy số người, số hộ của tháng cao nhất thay vì cộng dồn, kế toán xác nhận hoặc sửa khi lưu",
+    "Cảnh báo khi một khoản nộp hoặc rút tiền ngân hàng có thể đã ghi ở phiếu khác (chỉ nhắc, không chặn)",
+    "Trợ lý khóa sổ có nút đi thẳng tới nơi cần sửa và tự chuyển sang đúng năm đang kiểm"
   ],
-  "sha256": "1b80681fed5f34dcd822ce5e3a40234d6823870fad47b24cc521f98f39366574",
-  "size": 58342897
+  "sha256": "c157d36c70f1f2b5f0ccf0a166e67a9fce5952ee4a15a095a2ac8b29d50dfbec",
+  "size": 58440614
 }

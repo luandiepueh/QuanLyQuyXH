@@ -1,5 +1,19 @@
 [
     {
+        "version": "F1.1.30",
+        "release_date": "2027-01-01",
+        "changelog": [
+            "Sang năm mới khi năm cũ chưa khóa sổ: Trang chủ, phiếu thu/chi, sổ tạm ứng, sổ đầu tư và số dư theo nguồn ngân hàng vẫn hiện đúng số dư mang sang, không còn về 0. Có nút Mở niên độ năm mới ở Hệ thống → Chọn niên độ làm việc, không cần khóa sổ năm cũ trước. Khi khóa sổ, phần mềm báo trước nếu có phiếu của năm sau bị âm quỹ",
+            "Quỹ Vì người nghèo: chi quản lý quỹ theo dõi riêng qua TK 138 (ngân sách cấp bù), không tính vào tiền vận động; có sổ Chi quản lý quỹ (TK 138) và nút chuyển các khoản đã ghi TK 6422 sang TK 138. Các phiếu cũ giữ nguyên cho tới khi đơn vị bấm chuyển. Quỹ Biển Đảo không thay đổi",
+            "Báo cáo năm mới cho Quỹ Vì người nghèo và Quỹ Biển Đảo: tách nguồn địa phương và nguồn Thành phố, xuất Excel theo mẫu, lưu và cấp số hiệu",
+            "Chọn mục lục nhanh hơn: phiếu chi, Báo Nợ mở bảng mục chi chia nhóm trên một màn hình; phiếu thu, Báo Có chọn theo thẻ \"Tiền này từ đâu?\". Gõ nhanh được cả mục, số tiền và nguồn, ví dụ \"05 5tr tp\"",
+            "Thứ tự ô trên 4 loại phiếu: người nộp/nhận, diễn giải, rồi tới số tiền; chọn đối tượng thì có gợi ý theo phiếu lần trước",
+            "Thêm ô Số lượt, Số thẻ ở các mục chi cần khai. Báo cáo nhiều tháng lấy số người, số hộ của tháng cao nhất thay vì cộng dồn, kế toán xác nhận hoặc sửa khi lưu",
+            "Cảnh báo khi một khoản nộp hoặc rút tiền ngân hàng có thể đã ghi ở phiếu khác (chỉ nhắc, không chặn)",
+            "Trợ lý khóa sổ có nút đi thẳng tới nơi cần sửa và tự chuyển sang đúng năm đang kiểm"
+        ]
+    },
+    {
         "version": "F1.1.29",
         "release_date": "2026-12-27",
         "changelog": [
